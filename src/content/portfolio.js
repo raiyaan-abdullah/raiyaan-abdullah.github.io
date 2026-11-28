@@ -73,7 +73,7 @@ export const publications = [
     year: "2026",
     authors: "Raiyaan Abdullah, Shehreen Azad, Yogesh Singh Rawat",
     image: "images/publications/polsima.png",
-    publicationHref: "https://arxiv.org/abs/2606.31187",
+    publicationHref: "https://link.springer.com/chapter/10.1007/978-3-032-37258-1_11",
     projectHref: "https://raiyaan.xyz/Learn-to-Deny-webpage/"
   },
   {
@@ -83,6 +83,8 @@ export const publications = [
     authors: "Austin C Baker*, Raiyaan Abdullah*, Daniel Zeev Yoffe, Shruti Vyas, Yogesh S Rawat",
     authorNote: "* Equal contribution",
     image: "images/publications/a3_bench.png"
+    publicationHref: "https://arxiv.org/abs/2611.24762v1",
+    projectHref: "https://a3bench.github.io/a3bench/"
   },
   {
     title: "LG-Align: Language-Guided Global Retrieval to Local Region Voting",
@@ -151,6 +153,7 @@ export const education = [
 
 export const service = {
   reviewer: [
+    "AAAI '27",
     "CVPR '24, '25, '26",
     "ICCV '25",
     "ECCV '26",
