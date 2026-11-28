@@ -82,7 +82,7 @@ export const publications = [
     year: "2026",
     authors: "Austin C Baker*, Raiyaan Abdullah*, Daniel Zeev Yoffe, Shruti Vyas, Yogesh S Rawat",
     authorNote: "* Equal contribution",
-    image: "images/publications/a3_bench.png"
+    image: "images/publications/a3_bench.png",
     publicationHref: "https://arxiv.org/abs/2611.24762v1",
     projectHref: "https://a3bench.github.io/a3bench/"
   },
