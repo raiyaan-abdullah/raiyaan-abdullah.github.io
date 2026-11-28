@@ -138,7 +138,7 @@ export const education = [
     title: "Ph.D. in Computer Science",
     place: "Institute of Artificial Intelligence, University of Central Florida",
     href: "https://www.ucf.edu/institute-of-artificial-intelligence/",
-    detail: ["Supervisor: ", { text: "Dr. Yogesh S Rawat", href: "https://www.crcv.ucf.edu/person/rawat/" }, "."]
+    detail: ["Supervisor: ", { text: "Dr. Yogesh S Rawat", href: "https://v4xlab.github.io/" }, "."]
   },
   {
     period: "Jan. 2017 – Jan. 2022",
