@@ -46,7 +46,7 @@ export const profile = {
       },
       ", supervised by ",
       {
-        text: "Dr. Yogesh Singh Rawat",
+        text: "Dr. Yogesh S Rawat",
         href: "https://www.crcv.ucf.edu/person/rawat/"
       },
       ". I am interested in ",
@@ -71,7 +71,7 @@ export const publications = [
     title: "Learning to Deny: Action Denial in Multimodal Large Language Models",
     venue: "ECCV Spotlight 🌟",
     year: "2026",
-    authors: "Raiyaan Abdullah, Shehreen Azad, Yogesh Singh Rawat",
+    authors: "Raiyaan Abdullah, Shehreen Azad, Yogesh S Rawat",
     image: "images/publications/polsima.png",
     publicationHref: "https://link.springer.com/chapter/10.1007/978-3-032-37258-1_11",
     projectHref: "https://raiyaan.xyz/Learn-to-Deny-webpage/"
@@ -99,7 +99,7 @@ export const publications = [
     title: "Punching Bag vs. Punching Person: Motion Transferability in Videos",
     venue: "ICCV",
     year: "2025",
-    authors: "Raiyaan Abdullah, Jared Claypoole, Michael Cogswell, Ajay Divakaran, Yogesh Singh Rawat",
+    authors: "Raiyaan Abdullah, Jared Claypoole, Michael Cogswell, Ajay Divakaran, Yogesh S Rawat",
     image: "images/publications/punching_bag.jpg",
     publicationHref: "https://openaccess.thecvf.com/content/ICCV2025/papers/Abdullah_Punching_Bag_vs._Punching_Person_Motion_Transferability_in_Videos_ICCV_2025_paper.pdf",
     projectHref: "https://raiyaan.xyz/Motion-Transfer-webpage/"
@@ -108,7 +108,7 @@ export const publications = [
     title: "iSafetyBench: A Video-Language Benchmark for Safety in Industrial Environment",
     venue: "ICCV VISION Workshop",
     year: "2025",
-    authors: "Raiyaan Abdullah, Yogesh Singh Rawat, Shruti Vyas",
+    authors: "Raiyaan Abdullah, Yogesh S Rawat, Shruti Vyas",
     image: "images/publications/isafety.png",
     publicationHref: "https://openaccess.thecvf.com/content/ICCV2025W/VISION%2725/papers/Abdullah_iSafetyBench_A_video-language_benchmark_for_safety_in_industrial_environment_ICCVW_2025_paper.pdf",
     projectHref: "https://isafetybench.github.io/"
@@ -117,7 +117,7 @@ export const publications = [
     title: "Probing Conceptual Understanding of Large Visual-Language Models",
     venue: "CVPR MMFM Workshop",
     year: "2024",
-    authors: "Madeline Schiappa, Raiyaan Abdullah, Shehreen Azad, Jared Claypoole, Michael Cogswell, Ajay Divakaran, Yogesh Singh Rawat",
+    authors: "Madeline Schiappa, Raiyaan Abdullah, Shehreen Azad, Jared Claypoole, Michael Cogswell, Ajay Divakaran, Yogesh S Rawat",
     image: "images/publications/ProbeR.png",
     publicationHref: "https://openaccess.thecvf.com/content/CVPR2024W/MMFM/papers/Schiappa_Probing_Conceptual_Understanding_of_Large_Visual-Language_Models_CVPRW_2024_paper.pdf",
     projectHref: "https://github.com/DeepLearningRobustnessStudies/UnderstandingVisualTextModels"
@@ -138,7 +138,7 @@ export const education = [
     title: "Ph.D. in Computer Science",
     place: "Institute of Artificial Intelligence, University of Central Florida",
     href: "https://www.ucf.edu/institute-of-artificial-intelligence/",
-    detail: ["Supervisor: ", { text: "Dr. Yogesh Singh Rawat", href: "https://www.crcv.ucf.edu/person/rawat/" }, "."]
+    detail: ["Supervisor: ", { text: "Dr. Yogesh S Rawat", href: "https://www.crcv.ucf.edu/person/rawat/" }, "."]
   },
   {
     period: "Jan. 2017 – Jan. 2022",
