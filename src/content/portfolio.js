@@ -47,7 +47,7 @@ export const profile = {
       ", supervised by ",
       {
         text: "Dr. Yogesh S Rawat",
-        href: "https://www.crcv.ucf.edu/person/rawat/"
+        href: "https://v4xlab.github.io/"
       },
       ". I am interested in ",
       {
